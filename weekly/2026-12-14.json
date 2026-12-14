@@ -1,0 +1,1303 @@
+{
+  "edition": "2026-12-14",
+  "date": "2026-12-07",
+  "week": 50,
+  "period": {
+    "start": "2026-12-07 09:00",
+    "end": "2026-12-14 23:25"
+  },
+  "headline": "恒指冲高回落，周线基本走平，算力芯片 2 家标的同日披露股份回购",
+  "overview": "恒生指数本周收于 22,332.37，较上周收盘上涨 0.27%（+59.85 点）；2026-12-08 触及周内高点 22,552.78，之后 4 个交易日有 3 日收跌，最新收市较该高点回落 0.98%。主板成交额由 2026-12-07 的 1973 亿港元降至 1722 亿港元（2026-12-14），较区间首日下跌 12.70%，量能明显收敛。A 股方向，本期标的池内 5 家发行人披露公告（算力芯片 2 家、半导体设备 1 家、半导体设计 1 家），其中 2026-12-11 最为集中。",
+  "mode": "rule",
+  "generated_at": "2026-12-14T23:25:00+08:00",
+  "data_through": "2026-12-14",
+  "report": {
+    "headline": "恒指冲高回落，周线基本走平，算力芯片 2 家标的同日披露股份回购",
+    "overview": "恒生指数本周收于 22,332.37，较上周收盘上涨 0.27%（+59.85 点）；2026-12-08 触及周内高点 22,552.78，之后 4 个交易日有 3 日收跌，最新收市较该高点回落 0.98%。主板成交额由 2026-12-07 的 1973 亿港元降至 1722 亿港元（2026-12-14），较区间首日下跌 12.70%，量能明显收敛。A 股方向，本期标的池内 5 家发行人披露公告（算力芯片 2 家、半导体设备 1 家、半导体设计 1 家），其中 2026-12-11 最为集中。",
+    "overview_source_ids": [
+      "S11",
+      "S01"
+    ],
+    "ashare": {
+      "summary": "本期 5 家发行人合计披露 6 份公告，集中在股份回购、资本运作。",
+      "summary_source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "drivers": [
+        {
+          "text": "算力芯片方向 北京君正、澜起科技 等 2 家披露公告。",
+          "source_ids": [
+            "S03",
+            "S02"
+          ],
+          "metric_ids": [
+            "m:filings.issuers"
+          ]
+        },
+        {
+          "text": "半导体设备方向 中微公司 等 1 家披露公告。",
+          "source_ids": [
+            "S01"
+          ],
+          "metric_ids": [
+            "m:filings.issuers"
+          ]
+        },
+        {
+          "text": "半导体设计方向 韦尔股份 等 1 家披露公告。",
+          "source_ids": [
+            "S04"
+          ],
+          "metric_ids": [
+            "m:filings.issuers"
+          ]
+        }
+      ]
+    },
+    "hk": {
+      "summary": "恒生指数本周上涨 0.27%，振幅 1.46%，日均成交额 1832 亿港元。",
+      "summary_source_ids": [
+        "S10",
+        "S11"
+      ],
+      "drivers": [
+        {
+          "text": "2026-12-07 主板成交额 1973 亿港元，恒生指数收市 22,351.86。",
+          "source_ids": [
+            "S06"
+          ],
+          "metric_ids": [
+            "m:hk.day.2026-12-07.turnover",
+            "m:hk.day.2026-12-07.close"
+          ]
+        },
+        {
+          "text": "2026-12-08 主板成交额 1779 亿港元，恒生指数收市 22,552.78。",
+          "source_ids": [
+            "S07"
+          ],
+          "metric_ids": [
+            "m:hk.day.2026-12-08.turnover",
+            "m:hk.day.2026-12-08.close"
+          ]
+        },
+        {
+          "text": "2026-12-09 主板成交额 1561 亿港元，恒生指数收市 22,443.29。",
+          "source_ids": [
+            "S08"
+          ],
+          "metric_ids": [
+            "m:hk.day.2026-12-09.turnover",
+            "m:hk.day.2026-12-09.close"
+          ]
+        },
+        {
+          "text": "2026-12-10 主板成交额 1817 亿港元，恒生指数收市 22,424.43。",
+          "source_ids": [
+            "S09"
+          ],
+          "metric_ids": [
+            "m:hk.day.2026-12-10.turnover",
+            "m:hk.day.2026-12-10.close"
+          ]
+        },
+        {
+          "text": "2026-12-11 主板成交额 2143 亿港元，恒生指数收市 22,227.41。",
+          "source_ids": [
+            "S10"
+          ],
+          "metric_ids": [
+            "m:hk.day.2026-12-11.turnover",
+            "m:hk.day.2026-12-11.close"
+          ]
+        },
+        {
+          "text": "2026-12-14 主板成交额 1722 亿港元，恒生指数收市 22,332.37。",
+          "source_ids": [
+            "S11"
+          ],
+          "metric_ids": [
+            "m:hk.day.2026-12-14.turnover",
+            "m:hk.day.2026-12-14.close"
+          ]
+        }
+      ]
+    },
+    "highlights": [
+      {
+        "market": "港股",
+        "category": "市场结构",
+        "title": "恒指触及 22,552.78 后回落，周线上涨 0.27%",
+        "reported": "2026-12-07 至 2026-12-14 共 6 个交易日；2026-12-08 收于周内高点 22,552.78；其后 4 个交易日有 3 日收跌；最新收市 22,332.37 较该高点回落 0.98%；但全周仅上涨 0.27%，涨幅基本回吐。",
+        "analysis": "指数层面仍是区间震荡，日内高点未能转化为周线涨幅；在成交额同步收缩的情况下，上行动能不足，2026-12-14 成交额较 2026-12-07 减少 -12.7%。",
+        "watch": "关注下周成交额能否回到日均 1832 亿港元 的水平。",
+        "source_ids": [
+          "S10",
+          "S11"
+        ],
+        "metric_ids": [
+          "m:hk.week_change_pct",
+          "m:hk.high",
+          "m:hk.drawdown_from_high_pct",
+          "m:hk.turnover_change_pct"
+        ]
+      },
+      {
+        "market": "A股",
+        "category": "板块动向",
+        "title": "算力芯片 2 家标的同期完成股份回购",
+        "reported": "2026-12-11 是本窗口披露最密集的一天，算力芯片环节两家标的落在同一批，合计 2 份公告，披露时点与口径一致。这意味着该环节的经营读数第一次能横向对照，而不再是各自独立的单点事件。",
+        "analysis": "反映管理层对当前股价与资本配置的态度。同窗口密集披露不改变基本面，但把定价依据从预期换成可核对的数据，板块内部分化因此显性化，而不是整体同向移动。",
+        "watch": "看这批披露后机构解读是否收敛到同一组指标，以及同环节未披露标的的跟进节奏。",
+        "source_ids": [
+          "S03",
+          "S02"
+        ],
+        "metric_ids": [
+          "m:filings.busiest_count"
+        ]
+      }
+    ],
+    "intel": [
+      {
+        "thread": "产业政策",
+        "attribute": "政策发布",
+        "track": "official",
+        "track_label": "官方",
+        "title": "关于印发《荆州区人工智能OPC“一类事”改革总体实施方案》 的通知",
+        "note": "",
+        "published": "2026-12-12T05:13+08:00",
+        "caveat": false,
+        "source_ids": [
+          "S12"
+        ]
+      },
+      {
+        "thread": "产业政策",
+        "attribute": "政策发布",
+        "track": "official",
+        "track_label": "官方",
+        "title": "《湖北省人工智能OPC生态社区管理办法 （试行）》政策解读",
+        "note": "",
+        "published": "2026-12-11T17:22+08:00",
+        "caveat": false,
+        "source_ids": [
+          "S13"
+        ]
+      },
+      {
+        "thread": "产业政策",
+        "attribute": "政策发布",
+        "track": "official",
+        "track_label": "官方",
+        "title": "河北：出台措施支持人工智能OPC人才发展赋能新质生产力培育- 地方",
+        "note": "",
+        "published": "2026-12-10T09:54+08:00",
+        "caveat": false,
+        "source_ids": [
+          "S14"
+        ]
+      },
+      {
+        "thread": "产业政策",
+        "attribute": "政策发布",
+        "track": "official",
+        "track_label": "官方",
+        "title": "人工智能赋能千行百业（开局之年看规划落实进度条）",
+        "note": "",
+        "published": "2026-12-08T09:50+08:00",
+        "caveat": false,
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "thread": "重大项目",
+        "attribute": "项目进展",
+        "track": "official",
+        "track_label": "官方",
+        "title": "北京医疗机构明年普遍落地人工智能产品 百年老院为机房配上“AI管家”",
+        "note": "根据北京市卫生健康委员会规划，到2027年，本市医疗卫生机构将普遍开展人工智能产品落地应用，AI融入医院临床诊疗、运行管理全链条。",
+        "published": "2026-12-12T09:44+08:00",
+        "caveat": false,
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "thread": "重大项目",
+        "attribute": "项目进展",
+        "track": "official",
+        "track_label": "官方",
+        "title": "以场景应用牵引技术落地 “向新而行”AI+氢能场景推介及供需对接会成功举办",
+        "note": "",
+        "published": "2026-12-11T16:44+08:00",
+        "caveat": false,
+        "source_ids": [
+          "S17"
+        ]
+      },
+      {
+        "thread": "重大项目",
+        "attribute": "项目进展",
+        "track": "media",
+        "track_label": "白名单媒体",
+        "title": "【早报】华尔街投行，唱多中国AI股；英伟达连跌5日；国内首个智驾险落地，首批覆盖八家车企",
+        "note": "",
+        "published": "2026-12-14T11:34+08:00",
+        "caveat": true,
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "thread": "重大项目",
+        "attribute": "其他",
+        "track": "media",
+        "track_label": "白名单媒体",
+        "title": "杰创智能：智算云服务中心项目总投资拟调增至27.35亿元",
+        "note": "",
+        "published": "2026-12-11T22:31+08:00",
+        "caveat": true,
+        "source_ids": [
+          "S19"
+        ]
+      },
+      {
+        "thread": "投融资",
+        "attribute": "资本事件",
+        "track": "media",
+        "track_label": "白名单媒体",
+        "title": "通用物理AI公司子午线光年完成亿元级种子轮融资",
+        "note": "新京报贝壳财经讯（记者罗亦丹）记者12月14日获悉，通用物理AI公司子午线光年（下称“子午线”）完成亿元级种子轮融资。本轮由数家顶级投资机构联合加注，高瓴...。",
+        "published": "2026-12-14T19:56+08:00",
+        "caveat": false,
+        "source_ids": [
+          "S20"
+        ]
+      },
+      {
+        "thread": "投融资",
+        "attribute": "技术产品",
+        "track": "media",
+        "track_label": "白名单媒体",
+        "title": "AI芯片担保融资规模突破2000亿美元！杠杆风险隐现",
+        "note": "财联社12月14日讯 以人工智能（AI）芯片为抵押的借款规模已超过2000亿美元。随着越来越多的AI公司和新锐云服务商转向举债购买英伟达和谷歌的处理器，芯片抵押贷款已成为AI基础设施支出中增长最快的领...。",
+        "published": "2026-12-14T19:05+08:00",
+        "caveat": false,
+        "source_ids": [
+          "S21"
+        ]
+      },
+      {
+        "thread": "投融资",
+        "attribute": "资本事件",
+        "track": "media",
+        "track_label": "白名单媒体",
+        "title": "百曜科技连续完成两轮融资，一个AI虚拟细胞团队火了",
+        "note": "投资界获悉，AI虚拟细胞企业（AI virtual cell，简称“AIVC”）百曜科技（Vitaura）刚刚连续完成两轮融资，投资方包括华控基金、康君资本、零。",
+        "published": "2026-12-14T16:02+08:00",
+        "caveat": false,
+        "source_ids": [
+          "S22"
+        ]
+      },
+      {
+        "thread": "投融资",
+        "attribute": "资本事件",
+        "track": "media",
+        "track_label": "白名单媒体",
+        "title": "OpenAI拟于明年上半年完成IPO",
+        "note": "",
+        "published": "2026-12-14T13:11+08:00",
+        "caveat": false,
+        "source_ids": [
+          "S23"
+        ]
+      }
+    ],
+    "other_updates": [
+      {
+        "market": "A股",
+        "category": "资本运作",
+        "title": "中微公司（688012） · 资本运作",
+        "reported": "中微公司披露的事项为：关于发行股份及支付现金购买资产并募集配套资金之部分限售股上市流通；中信证券股份有限公司关于中微半导体设备（上海）股份有限公司发行股份及支付现金购买资产并募集配套资金之部分限售股上市流通的核查意见。",
+        "note": "",
+        "source_ids": [
+          "S01"
+        ]
+      },
+      {
+        "market": "A股",
+        "category": "股份回购",
+        "title": "韦尔股份（603501） · 股份回购",
+        "reported": "韦尔股份披露的事项为：关于以集中竞价方式首次回购A股股份的进展。",
+        "note": "",
+        "source_ids": [
+          "S04"
+        ]
+      },
+      {
+        "market": "A股",
+        "category": "股份回购",
+        "title": "中际旭创（300308） · 股份回购",
+        "reported": "中际旭创披露的事项为：关于回购股份注销完成暨股份变动。",
+        "note": "",
+        "source_ids": [
+          "S05"
+        ]
+      }
+    ],
+    "next_watch": [
+      {
+        "text": "2026-12-15—2026-12-20 工业增加值与社会消费品零售",
+        "date": "2026-12-15",
+        "date_end": "2026-12-20",
+        "when": "2026-12-15—2026-12-20",
+        "name": "工业增加值与社会消费品零售",
+        "certainty": "规则推算",
+        "source_ids": [],
+        "basis": "日历规则：cn_activity"
+      }
+    ],
+    "previous_check": [
+      {
+        "title": "上期第一项判断",
+        "status": "待验证",
+        "note": "上期判断，本期未取得足以判定的新证据。",
+        "source_ids": []
+      },
+      {
+        "title": "上期第两项判断",
+        "status": "待验证",
+        "note": "上期判断，本期未取得足以判定的新证据。",
+        "source_ids": []
+      }
+    ],
+    "origin": "rule"
+  },
+  "metrics": {
+    "has_quote": true,
+    "series": {
+      "dates": [
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14"
+      ],
+      "index": [
+        22351.86,
+        22552.78,
+        22443.29,
+        22424.43,
+        22227.41,
+        22332.37
+      ],
+      "turnover": [
+        197310101706.0,
+        177872583988.0,
+        156073292724.0,
+        181668277011.0,
+        214300368001.0,
+        172244626171.0
+      ],
+      "change_pct": [
+        0.35622372322485774,
+        0.8988961097644577,
+        -0.4854833860836627,
+        -0.08403402531447224,
+        -0.8785953533713031,
+        0.4722097626309152
+      ]
+    },
+    "notes": [],
+    "sessions": 6,
+    "base_prev": 22272.52,
+    "close": 22332.37,
+    "prev_close": 22227.41,
+    "week_change_pct": 0.2687167864255935,
+    "week_change_points": 59.849999999998545,
+    "high": 22552.78,
+    "high_date": "2026-12-08",
+    "low": 22227.41,
+    "low_date": "2026-12-11",
+    "amplitude_pct": 1.4608584928871946,
+    "drawdown_from_high_pct": -0.9773074538926063,
+    "down_days_after_high": 3,
+    "sessions_after_high": 4,
+    "up_days": 3,
+    "down_days": 3,
+    "turnover_first": 197310101706.0,
+    "turnover_last": 172244626171.0,
+    "turnover_avg": 183244874933.5,
+    "turnover_change_pct": -12.703594655456907,
+    "turnover_last_vs_avg_pct": -6.003032153828047,
+    "turnover_max": 214300368001.0,
+    "turnover_min": 156073292724.0,
+    "turnover_max_min_ratio": 1.3730752024304937,
+    "turnover_sum": 1099469249601.0,
+    "change_avg_pct": 0.046536138475132084,
+    "best_day_pct": 0.8988961097644577,
+    "worst_day_pct": -0.8785953533713031,
+    "first_session": "2026-12-07",
+    "last_session": "2026-12-14",
+    "data_through": "2026-12-14",
+    "issuers": 5,
+    "themes": {
+      "半导体设备": 1,
+      "算力芯片": 2,
+      "半导体设计": 1,
+      "光模块": 1
+    },
+    "busiest_date": "2026-12-11",
+    "busiest_count": 2,
+    "category_counts": {
+      "资本运作": 1,
+      "股份回购": 4
+    },
+    "total_filings": 6,
+    "quote_ids": [
+      "S06",
+      "S07",
+      "S08",
+      "S09",
+      "S10",
+      "S11"
+    ]
+  },
+  "ledger": [
+    {
+      "id": "hk.week_change_pct",
+      "label": "恒指周涨跌幅",
+      "value": 0.2687167864255935
+    },
+    {
+      "id": "hk.week_change_points",
+      "label": "恒指周涨跌点数",
+      "value": 59.849999999998545
+    },
+    {
+      "id": "hk.close",
+      "label": "恒指最新收市",
+      "value": 22332.37
+    },
+    {
+      "id": "hk.high",
+      "label": "恒指周内最高收市",
+      "value": 22552.78
+    },
+    {
+      "id": "hk.low",
+      "label": "恒指周内最低收市",
+      "value": 22227.41
+    },
+    {
+      "id": "hk.amplitude_pct",
+      "label": "恒指周内振幅",
+      "value": 1.4608584928871946
+    },
+    {
+      "id": "hk.drawdown_from_high_pct",
+      "label": "自周内高点的回落幅度",
+      "value": -0.9773074538926063
+    },
+    {
+      "id": "hk.turnover_first",
+      "label": "区间首个交易日主板成交额",
+      "value": 197310101706.0
+    },
+    {
+      "id": "hk.turnover_last",
+      "label": "区间最后一个交易日主板成交额",
+      "value": 172244626171.0
+    },
+    {
+      "id": "hk.turnover_avg",
+      "label": "区间日均主板成交额",
+      "value": 183244874933.5
+    },
+    {
+      "id": "hk.turnover_change_pct",
+      "label": "成交额较区间首日变化",
+      "value": -12.703594655456907
+    },
+    {
+      "id": "hk.turnover_last_vs_avg_pct",
+      "label": "最后一日成交额较日均变化",
+      "value": -6.003032153828047
+    },
+    {
+      "id": "hk.turnover_max",
+      "label": "区间最高单日成交额",
+      "value": 214300368001.0
+    },
+    {
+      "id": "hk.turnover_min",
+      "label": "区间最低单日成交额",
+      "value": 156073292724.0
+    },
+    {
+      "id": "hk.down_days_after_high",
+      "label": "高点之后收跌的交易日数（不连续计）",
+      "value": 3.0
+    },
+    {
+      "id": "hk.up_days",
+      "label": "区间上涨交易日数",
+      "value": 3.0
+    },
+    {
+      "id": "hk.down_days",
+      "label": "区间下跌交易日数",
+      "value": 3.0
+    },
+    {
+      "id": "hk.turnover_sum",
+      "label": "区间累计主板成交额",
+      "value": 1099469249601.0
+    },
+    {
+      "id": "hk.change_avg_pct",
+      "label": "日均涨跌幅",
+      "value": 0.046536138475132084
+    },
+    {
+      "id": "hk.best_day_pct",
+      "label": "单日最大涨幅",
+      "value": 0.8988961097644577
+    },
+    {
+      "id": "hk.worst_day_pct",
+      "label": "单日最大跌幅",
+      "value": -0.8785953533713031
+    },
+    {
+      "id": "hk.day.2026-12-07.change_pct",
+      "label": "2026-12-07 单日涨跌",
+      "value": 0.35622372322485774
+    },
+    {
+      "id": "hk.day.2026-12-07.turnover",
+      "label": "2026-12-07 成交额",
+      "value": 197310101706.0
+    },
+    {
+      "id": "hk.day.2026-12-07.close",
+      "label": "2026-12-07 收市",
+      "value": 22351.86
+    },
+    {
+      "id": "hk.day.2026-12-08.change_pct",
+      "label": "2026-12-08 单日涨跌",
+      "value": 0.8988961097644577
+    },
+    {
+      "id": "hk.day.2026-12-08.turnover",
+      "label": "2026-12-08 成交额",
+      "value": 177872583988.0
+    },
+    {
+      "id": "hk.day.2026-12-08.close",
+      "label": "2026-12-08 收市",
+      "value": 22552.78
+    },
+    {
+      "id": "hk.day.2026-12-09.change_pct",
+      "label": "2026-12-09 单日涨跌",
+      "value": -0.4854833860836627
+    },
+    {
+      "id": "hk.day.2026-12-09.turnover",
+      "label": "2026-12-09 成交额",
+      "value": 156073292724.0
+    },
+    {
+      "id": "hk.day.2026-12-09.close",
+      "label": "2026-12-09 收市",
+      "value": 22443.29
+    },
+    {
+      "id": "hk.day.2026-12-10.change_pct",
+      "label": "2026-12-10 单日涨跌",
+      "value": -0.08403402531447224
+    },
+    {
+      "id": "hk.day.2026-12-10.turnover",
+      "label": "2026-12-10 成交额",
+      "value": 181668277011.0
+    },
+    {
+      "id": "hk.day.2026-12-10.close",
+      "label": "2026-12-10 收市",
+      "value": 22424.43
+    },
+    {
+      "id": "hk.day.2026-12-11.change_pct",
+      "label": "2026-12-11 单日涨跌",
+      "value": -0.8785953533713031
+    },
+    {
+      "id": "hk.day.2026-12-11.turnover",
+      "label": "2026-12-11 成交额",
+      "value": 214300368001.0
+    },
+    {
+      "id": "hk.day.2026-12-11.close",
+      "label": "2026-12-11 收市",
+      "value": 22227.41
+    },
+    {
+      "id": "hk.day.2026-12-14.change_pct",
+      "label": "2026-12-14 单日涨跌",
+      "value": 0.4722097626309152
+    },
+    {
+      "id": "hk.day.2026-12-14.turnover",
+      "label": "2026-12-14 成交额",
+      "value": 172244626171.0
+    },
+    {
+      "id": "hk.day.2026-12-14.close",
+      "label": "2026-12-14 收市",
+      "value": 22332.37
+    },
+    {
+      "id": "filings.issuers",
+      "label": "本期公告覆盖的发行人数",
+      "value": 5.0
+    },
+    {
+      "id": "filings.total_filings",
+      "label": "本期公告份数合计",
+      "value": 6.0
+    },
+    {
+      "id": "filings.themes",
+      "label": "本期覆盖的细分主题数",
+      "value": 4.0
+    },
+    {
+      "id": "filings.busiest_count",
+      "label": "单日公告最集中的发行人数",
+      "value": 2.0
+    }
+  ],
+  "coverage": [
+    {
+      "channel": "company_fact",
+      "ok": true,
+      "count": 5,
+      "failures": [],
+      "pool": 28
+    },
+    {
+      "channel": "quote",
+      "ok": true,
+      "count": 6,
+      "sessions_looked": 6
+    },
+    {
+      "channel": "clue",
+      "ok": true,
+      "count": 0,
+      "failures": []
+    },
+    {
+      "channel": "intel",
+      "ok": true,
+      "count": 12,
+      "official": 6,
+      "media": 6,
+      "failures": []
+    },
+    {
+      "channel": "calendar",
+      "ok": true,
+      "count": 1
+    }
+  ],
+  "model_attempts": [
+    {
+      "attempt": 1,
+      "result": "unavailable",
+      "reason": "DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 00bb2f8f-711d-441d-9c59-90b068fb656c)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}"
+    },
+    {
+      "result": "fallback",
+      "mode": "rule"
+    }
+  ],
+  "sources": [
+    {
+      "channel": "company_fact",
+      "market": "A股",
+      "title": "中微公司（688012）资本运作",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225719513.PDF",
+      "published": "2026-12-11T00:00+08:00",
+      "date_only": true,
+      "source": "巨潮资讯网",
+      "source_url": "https://www.cninfo.com.cn",
+      "source_tier": "official",
+      "source_tier_label": "上市公司一手公告",
+      "registered_source_id": "cninfo",
+      "snippet": "中微公司（688012）本期披露：关于发行股份及支付现金购买资产并募集配套资金之部分限售股上市流通、中信证券股份有限公司关于中微半导体设备（上海）股份有限公司发行股份及支付现金购买资产并募集配套资金之部分限售股上市流通的核查意见。",
+      "issuer_code": "688012",
+      "issuer_name": "中微公司",
+      "theme": "半导体设备",
+      "categories": [
+        "资本运作"
+      ],
+      "glosses": [
+        "触动股本与利益分配结构，直接改变每股口径"
+      ],
+      "filing_count": 2,
+      "announcements": [
+        {
+          "title": "关于发行股份及支付现金购买资产并募集配套资金之部分限售股上市流通的公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225719513.PDF",
+          "date": "2026-12-11",
+          "category": "资本运作",
+          "date_only": true
+        },
+        {
+          "title": "中信证券股份有限公司关于中微半导体设备（上海）股份有限公司发行股份及支付现金购买资产并募集配套资金之部分限售股上市流通的核查意见",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225719512.PDF",
+          "date": "2026-12-11",
+          "category": "资本运作",
+          "date_only": true
+        }
+      ],
+      "id": "S01"
+    },
+    {
+      "channel": "company_fact",
+      "market": "A股",
+      "title": "澜起科技（688008）股份回购",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225719252.PDF",
+      "published": "2026-12-11T00:00+08:00",
+      "date_only": true,
+      "source": "巨潮资讯网",
+      "source_url": "https://www.cninfo.com.cn",
+      "source_tier": "official",
+      "source_tier_label": "上市公司一手公告",
+      "registered_source_id": "cninfo",
+      "snippet": "澜起科技（688008）本期披露：澜起科技关于变更部分回购A股股份用途并注销暨通知债权人。",
+      "issuer_code": "688008",
+      "issuer_name": "澜起科技",
+      "theme": "算力芯片",
+      "categories": [
+        "股份回购"
+      ],
+      "glosses": [
+        "反映管理层对当前股价与资本配置的态度"
+      ],
+      "filing_count": 1,
+      "announcements": [
+        {
+          "title": "澜起科技关于变更部分回购A股股份用途并注销暨通知债权人的公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225719252.PDF",
+          "date": "2026-12-11",
+          "category": "股份回购",
+          "date_only": true
+        }
+      ],
+      "id": "S02"
+    },
+    {
+      "channel": "company_fact",
+      "market": "A股",
+      "title": "北京君正（300223）股份回购",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-09/1225715591.PDF",
+      "published": "2026-12-09T16:20+08:00",
+      "date_only": false,
+      "source": "巨潮资讯网",
+      "source_url": "https://www.cninfo.com.cn",
+      "source_tier": "official",
+      "source_tier_label": "上市公司一手公告",
+      "registered_source_id": "cninfo",
+      "snippet": "北京君正（300223）本期披露：回购股份注销完成暨股份变动公告。",
+      "issuer_code": "300223",
+      "issuer_name": "北京君正",
+      "theme": "算力芯片",
+      "categories": [
+        "股份回购"
+      ],
+      "glosses": [
+        "反映管理层对当前股价与资本配置的态度"
+      ],
+      "filing_count": 1,
+      "announcements": [
+        {
+          "title": "回购股份注销完成暨股份变动公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-09/1225715591.PDF",
+          "date": "2026-12-09",
+          "category": "股份回购",
+          "date_only": false
+        }
+      ],
+      "id": "S03"
+    },
+    {
+      "channel": "company_fact",
+      "market": "A股",
+      "title": "韦尔股份（603501）股份回购",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225711067.PDF",
+      "published": "2026-12-08T00:00+08:00",
+      "date_only": true,
+      "source": "巨潮资讯网",
+      "source_url": "https://www.cninfo.com.cn",
+      "source_tier": "official",
+      "source_tier_label": "上市公司一手公告",
+      "registered_source_id": "cninfo",
+      "snippet": "韦尔股份（603501）本期披露：关于以集中竞价方式首次回购A股股份的进展公告。",
+      "issuer_code": "603501",
+      "issuer_name": "韦尔股份",
+      "theme": "半导体设计",
+      "categories": [
+        "股份回购"
+      ],
+      "glosses": [
+        "反映管理层对当前股价与资本配置的态度"
+      ],
+      "filing_count": 1,
+      "announcements": [
+        {
+          "title": "关于以集中竞价方式首次回购A股股份的进展公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225711067.PDF",
+          "date": "2026-12-08",
+          "category": "股份回购",
+          "date_only": true
+        }
+      ],
+      "id": "S04"
+    },
+    {
+      "channel": "company_fact",
+      "market": "A股",
+      "title": "中际旭创（300308）股份回购",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-07/1225712494.PDF",
+      "published": "2026-12-07T19:26+08:00",
+      "date_only": false,
+      "source": "巨潮资讯网",
+      "source_url": "https://www.cninfo.com.cn",
+      "source_tier": "official",
+      "source_tier_label": "上市公司一手公告",
+      "registered_source_id": "cninfo",
+      "snippet": "中际旭创（300308）本期披露：关于回购股份注销完成暨股份变动公告。",
+      "issuer_code": "300308",
+      "issuer_name": "中际旭创",
+      "theme": "光模块",
+      "categories": [
+        "股份回购"
+      ],
+      "glosses": [
+        "反映管理层对当前股价与资本配置的态度"
+      ],
+      "filing_count": 1,
+      "announcements": [
+        {
+          "title": "关于回购股份注销完成暨股份变动公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-07/1225712494.PDF",
+          "date": "2026-12-07",
+          "category": "股份回购",
+          "date_only": false
+        }
+      ],
+      "id": "S05"
+    },
+    {
+      "channel": "quote",
+      "market": "港股",
+      "title": "港交所 2026-12-07 每日成交及恒生指数",
+      "url": "https://www.hkex.com.hk/eng/stat/smstat/dayquot/d261207e.htm",
+      "published": "2026-12-07T16:00+08:00",
+      "date_only": true,
+      "session_date": "2026-12-07",
+      "source": "香港交易所",
+      "source_url": "https://www.hkex.com.hk",
+      "source_tier": "official",
+      "source_tier_label": "港交所官方行情",
+      "registered_source_id": "hkex",
+      "snippet": "日期 2026-12-07。主板成交额 197,310,101,706 港元。恒生指数收市 22351.86，前收市 22272.52。",
+      "turnover_hkd": 197310101706.0,
+      "index_close": 22351.86,
+      "index_prev": 22272.52,
+      "id": "S06"
+    },
+    {
+      "channel": "quote",
+      "market": "港股",
+      "title": "港交所 2026-12-08 每日成交及恒生指数",
+      "url": "https://www.hkex.com.hk/eng/stat/smstat/dayquot/d261208e.htm",
+      "published": "2026-12-08T16:00+08:00",
+      "date_only": true,
+      "session_date": "2026-12-08",
+      "source": "香港交易所",
+      "source_url": "https://www.hkex.com.hk",
+      "source_tier": "official",
+      "source_tier_label": "港交所官方行情",
+      "registered_source_id": "hkex",
+      "snippet": "日期 2026-12-08。主板成交额 177,872,583,988 港元。恒生指数收市 22552.78，前收市 22351.86。",
+      "turnover_hkd": 177872583988.0,
+      "index_close": 22552.78,
+      "index_prev": 22351.86,
+      "id": "S07"
+    },
+    {
+      "channel": "quote",
+      "market": "港股",
+      "title": "港交所 2026-12-09 每日成交及恒生指数",
+      "url": "https://www.hkex.com.hk/eng/stat/smstat/dayquot/d261209e.htm",
+      "published": "2026-12-09T16:00+08:00",
+      "date_only": true,
+      "session_date": "2026-12-09",
+      "source": "香港交易所",
+      "source_url": "https://www.hkex.com.hk",
+      "source_tier": "official",
+      "source_tier_label": "港交所官方行情",
+      "registered_source_id": "hkex",
+      "snippet": "日期 2026-12-09。主板成交额 156,073,292,724 港元。恒生指数收市 22443.29，前收市 22552.78。",
+      "turnover_hkd": 156073292724.0,
+      "index_close": 22443.29,
+      "index_prev": 22552.78,
+      "id": "S08"
+    },
+    {
+      "channel": "quote",
+      "market": "港股",
+      "title": "港交所 2026-12-10 每日成交及恒生指数",
+      "url": "https://www.hkex.com.hk/eng/stat/smstat/dayquot/d261210e.htm",
+      "published": "2026-12-10T16:00+08:00",
+      "date_only": true,
+      "session_date": "2026-12-10",
+      "source": "香港交易所",
+      "source_url": "https://www.hkex.com.hk",
+      "source_tier": "official",
+      "source_tier_label": "港交所官方行情",
+      "registered_source_id": "hkex",
+      "snippet": "日期 2026-12-10。主板成交额 181,668,277,011 港元。恒生指数收市 22424.43，前收市 22443.29。",
+      "turnover_hkd": 181668277011.0,
+      "index_close": 22424.43,
+      "index_prev": 22443.29,
+      "id": "S09"
+    },
+    {
+      "channel": "quote",
+      "market": "港股",
+      "title": "港交所 2026-12-11 每日成交及恒生指数",
+      "url": "https://www.hkex.com.hk/eng/stat/smstat/dayquot/d261211e.htm",
+      "published": "2026-12-11T16:00+08:00",
+      "date_only": true,
+      "session_date": "2026-12-11",
+      "source": "香港交易所",
+      "source_url": "https://www.hkex.com.hk",
+      "source_tier": "official",
+      "source_tier_label": "港交所官方行情",
+      "registered_source_id": "hkex",
+      "snippet": "日期 2026-12-11。主板成交额 214,300,368,001 港元。恒生指数收市 22227.41，前收市 22424.43。",
+      "turnover_hkd": 214300368001.0,
+      "index_close": 22227.41,
+      "index_prev": 22424.43,
+      "id": "S10"
+    },
+    {
+      "channel": "quote",
+      "market": "港股",
+      "title": "港交所 2026-12-14 每日成交及恒生指数",
+      "url": "https://www.hkex.com.hk/eng/stat/smstat/dayquot/d261214e.htm",
+      "published": "2026-12-14T16:00+08:00",
+      "date_only": true,
+      "session_date": "2026-12-14",
+      "source": "香港交易所",
+      "source_url": "https://www.hkex.com.hk",
+      "source_tier": "official",
+      "source_tier_label": "港交所官方行情",
+      "registered_source_id": "hkex",
+      "snippet": "日期 2026-12-14。主板成交额 172,244,626,171 港元。恒生指数收市 22332.37，前收市 22227.41。",
+      "turnover_hkd": 172244626171.0,
+      "index_close": 22332.37,
+      "index_prev": 22227.41,
+      "id": "S11"
+    },
+    {
+      "channel": "intel",
+      "market": "产业",
+      "title": "关于印发《荆州区人工智能OPC“一类事”改革总体实施方案》 的通知",
+      "url": "http://www.jingzhouqu.gov.cn/ztzl/hqzc/qujizc/202611/t20261112_1145684.shtml",
+      "published": "2026-12-12T05:13+08:00",
+      "date_only": false,
+      "source": "中国政府网",
+      "source_url": "http://jingzhouqu.gov.cn",
+      "source_tier": "official",
+      "source_tier_label": "政务公开",
+      "snippet": "关于印发《荆州区人工智能OPC“一类事”改革总体实施方案》 的通知    荆州区人民政府",
+      "feed_track": "official",
+      "feed_source": "中国政府网",
+      "track": "official",
+      "track_label": "官方",
+      "thread_hint": "产业政策",
+      "attribute_hint": "政策发布",
+      "thread": "产业政策",
+      "attribute": "政策发布",
+      "article_excerpt": "",
+      "id": "S12"
+    },
+    {
+      "channel": "intel",
+      "market": "产业",
+      "title": "《湖北省人工智能OPC生态社区管理办法 （试行）》政策解读",
+      "url": "https://kjt.hubei.gov.cn/zfxxgk_GK2020/zc2020/zcjd/202612/t20261211_6145129.shtml",
+      "published": "2026-12-11T17:22+08:00",
+      "date_only": false,
+      "source": "中国政府网",
+      "source_url": "https://kjt.hubei.gov.cn",
+      "source_tier": "official",
+      "source_tier_label": "政务公开",
+      "snippet": "《湖北省人工智能OPC生态社区管理办法 （试行）》政策解读    湖北省科学技术厅",
+      "feed_track": "official",
+      "feed_source": "中国政府网",
+      "track": "official",
+      "track_label": "官方",
+      "thread_hint": "产业政策",
+      "attribute_hint": "政策发布",
+      "thread": "产业政策",
+      "attribute": "政策发布",
+      "article_excerpt": "",
+      "id": "S13"
+    },
+    {
+      "channel": "intel",
+      "market": "产业",
+      "title": "河北：出台措施支持人工智能OPC人才发展赋能新质生产力培育- 地方",
+      "url": "https://chinajob.mohrss.gov.cn/h5/c/2026-12-10/660450.shtml",
+      "published": "2026-12-10T09:54+08:00",
+      "date_only": false,
+      "source": "中国政府网",
+      "source_url": "https://chinajob.mohrss.gov.cn",
+      "source_tier": "official",
+      "source_tier_label": "政务公开",
+      "snippet": "河北：出台措施支持人工智能OPC人才发展赋能新质生产力培育- 地方    中国就业网",
+      "feed_track": "official",
+      "feed_source": "中国政府网",
+      "track": "official",
+      "track_label": "官方",
+      "thread_hint": "产业政策",
+      "attribute_hint": "政策发布",
+      "thread": "产业政策",
+      "attribute": "政策发布",
+      "article_excerpt": "",
+      "id": "S14"
+    },
+    {
+      "channel": "intel",
+      "market": "产业",
+      "title": "人工智能赋能千行百业（开局之年看规划落实进度条）",
+      "url": "https://www.cac.gov.cn/2026-12/08/c_1798489292340534.htm",
+      "published": "2026-12-08T09:50+08:00",
+      "date_only": false,
+      "source": "国家互联网信息办公室",
+      "source_url": "https://cac.gov.cn",
+      "source_tier": "official",
+      "source_tier_label": "政务公开",
+      "snippet": "人工智能赋能千行百业（开局之年看规划落实进度条）    中央网络安全和信息化委员会办公室",
+      "feed_track": "official",
+      "feed_source": "国家互联网信息办公室",
+      "track": "official",
+      "track_label": "官方",
+      "thread_hint": "产业政策",
+      "attribute_hint": "政策发布",
+      "thread": "产业政策",
+      "attribute": "政策发布",
+      "article_excerpt": "",
+      "id": "S15"
+    },
+    {
+      "channel": "intel",
+      "market": "产业",
+      "title": "北京医疗机构明年普遍落地人工智能产品 百年老院为机房配上“AI管家”",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261212_4986145.html",
+      "published": "2026-12-12T09:44+08:00",
+      "date_only": false,
+      "source": "中国政府网",
+      "source_url": "https://beijing.gov.cn",
+      "source_tier": "official",
+      "source_tier_label": "政务公开",
+      "snippet": "北京医疗机构明年普遍落地人工智能产品 百年老院为机房配上“AI管家”    北京市人民政府门户网站",
+      "feed_track": "official",
+      "feed_source": "中国政府网",
+      "track": "official",
+      "track_label": "官方",
+      "thread_hint": "重大项目",
+      "attribute_hint": "项目进展",
+      "thread": "重大项目",
+      "attribute": "项目进展",
+      "article_excerpt": "根据北京市卫生健康委员会规划，到2027年，本市医疗卫生机构将普遍开展人工智能产品落地应用，AI融入医院临床诊疗、运行管理全链条。",
+      "id": "S16"
+    },
+    {
+      "channel": "intel",
+      "market": "产业",
+      "title": "以场景应用牵引技术落地 “向新而行”AI+氢能场景推介及供需对接会成功举办",
+      "url": "https://chanye.bjdx.gov.cn/chanye/qyfw8/cydt/2423447/index.html",
+      "published": "2026-12-11T16:44+08:00",
+      "date_only": false,
+      "source": "中国政府网",
+      "source_url": "https://chanye.bjdx.gov.cn",
+      "source_tier": "official",
+      "source_tier_label": "政务公开",
+      "snippet": "以场景应用牵引技术落地 “向新而行”AI+氢能场景推介及供需对接会成功举办    北京市大兴区人民政府",
+      "feed_track": "official",
+      "feed_source": "中国政府网",
+      "track": "official",
+      "track_label": "官方",
+      "thread_hint": "重大项目",
+      "attribute_hint": "项目进展",
+      "thread": "重大项目",
+      "attribute": "项目进展",
+      "article_excerpt": "",
+      "id": "S17"
+    },
+    {
+      "channel": "intel",
+      "market": "产业",
+      "title": "【早报】华尔街投行，唱多中国AI股；英伟达连跌5日；国内首个智驾险落地，首批覆盖八家车企",
+      "url": "https://www.cls.cn/detail/2556804",
+      "published": "2026-12-14T11:34+08:00",
+      "date_only": false,
+      "source": "财联社",
+      "source_url": "https://cls.cn",
+      "source_tier": "media",
+      "source_tier_label": "白名单媒体",
+      "snippet": "【早报】华尔街投行，唱多中国AI股；英伟达连跌5日；国内首个智驾险落地，首批覆盖八家车企    财联社",
+      "feed_track": "media",
+      "feed_source": "财联社",
+      "track": "media",
+      "track_label": "白名单媒体",
+      "thread_hint": "重大项目",
+      "attribute_hint": "项目进展",
+      "thread": "重大项目",
+      "attribute": "项目进展",
+      "article_excerpt": "",
+      "id": "S18"
+    },
+    {
+      "channel": "intel",
+      "market": "产业",
+      "title": "杰创智能：智算云服务中心项目总投资拟调增至27.35亿元",
+      "url": "https://m.cnstock.com/commonDetail/841835",
+      "published": "2026-12-11T22:31+08:00",
+      "date_only": false,
+      "source": "上海证券报",
+      "source_url": "https://m.cnstock.com",
+      "source_tier": "media",
+      "source_tier_label": "白名单媒体",
+      "snippet": "杰创智能：智算云服务中心项目总投资拟调增至27.35亿元    上海证券报·中国证券网",
+      "feed_track": "media",
+      "feed_source": "上海证券报",
+      "track": "media",
+      "track_label": "白名单媒体",
+      "thread_hint": "重大项目",
+      "attribute_hint": "其他",
+      "thread": "重大项目",
+      "attribute": "其他",
+      "article_excerpt": "",
+      "id": "S19"
+    },
+    {
+      "channel": "intel",
+      "market": "产业",
+      "title": "通用物理AI公司子午线光年完成亿元级种子轮融资",
+      "url": "https://m.21jingji.com/article/20261214/herald/c8ec49327a954c49b5c6107dce05ddda.html",
+      "published": "2026-12-14T19:56+08:00",
+      "date_only": false,
+      "source": "21 世纪经济报道",
+      "source_url": "https://m.21jingji.com",
+      "source_tier": "media",
+      "source_tier_label": "白名单媒体",
+      "snippet": "通用物理AI公司子午线光年完成亿元级种子轮融资    21财经",
+      "feed_track": "media",
+      "feed_source": "21 世纪经济报道",
+      "track": "media",
+      "track_label": "白名单媒体",
+      "thread_hint": "投融资",
+      "attribute_hint": "资本事件",
+      "thread": "投融资",
+      "attribute": "资本事件",
+      "article_excerpt": "通用物理AI公司子午线光年完成亿元级种子轮融资新京报贝壳财经讯（记者罗亦丹）记者12月14日获悉，通用物理AI公司子午线光年（下称“子午线”）完成亿元级种子轮融资。本轮由数家顶级投资机构联合加注，高瓴...",
+      "id": "S20"
+    },
+    {
+      "channel": "intel",
+      "market": "产业",
+      "title": "AI芯片担保融资规模突破2000亿美元！杠杆风险隐现",
+      "url": "https://m.21jingji.com/article/20261214/herald/3aa174d0cf7d96521cb71fe81fe367fd.html",
+      "published": "2026-12-14T19:05+08:00",
+      "date_only": false,
+      "source": "21 世纪经济报道",
+      "source_url": "https://m.21jingji.com",
+      "source_tier": "media",
+      "source_tier_label": "白名单媒体",
+      "snippet": "AI芯片担保融资规模突破2000亿美元！杠杆风险隐现    21财经",
+      "feed_track": "media",
+      "feed_source": "21 世纪经济报道",
+      "track": "media",
+      "track_label": "白名单媒体",
+      "thread_hint": "投融资",
+      "attribute_hint": "技术产品",
+      "thread": "投融资",
+      "attribute": "技术产品",
+      "article_excerpt": "财联社12月14日讯　以人工智能（AI）芯片为抵押的借款规模已超过2000亿美元。随着越来越多的AI公司和新锐云服务商转向举债购买英伟达和谷歌的处理器，芯片抵押贷款已成为AI基础设施支出中增长最快的领...",
+      "id": "S21"
+    },
+    {
+      "channel": "intel",
+      "market": "产业",
+      "title": "百曜科技连续完成两轮融资，一个AI虚拟细胞团队火了",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34694122",
+      "published": "2026-12-14T16:02+08:00",
+      "date_only": false,
+      "source": "澎湃新闻",
+      "source_url": "https://thepaper.cn",
+      "source_tier": "media",
+      "source_tier_label": "白名单媒体",
+      "snippet": "百曜科技连续完成两轮融资，一个AI虚拟细胞团队火了    ThePaper.cn",
+      "feed_track": "media",
+      "feed_source": "澎湃新闻",
+      "track": "media",
+      "track_label": "白名单媒体",
+      "thread_hint": "投融资",
+      "attribute_hint": "资本事件",
+      "thread": "投融资",
+      "attribute": "资本事件",
+      "article_excerpt": "投资界获悉，AI虚拟细胞企业（AI virtual cell，简称“AIVC”）百曜科技（Vitaura）刚刚连续完成两轮融资，投资方包括华控基金、康君资本、零",
+      "id": "S22"
+    },
+    {
+      "channel": "intel",
+      "market": "产业",
+      "title": "OpenAI拟于明年上半年完成IPO",
+      "url": "https://www.stcn.com/article/detail/4379747.html",
+      "published": "2026-12-14T13:11+08:00",
+      "date_only": false,
+      "source": "证券时报",
+      "source_url": "https://stcn.com",
+      "source_tier": "media",
+      "source_tier_label": "白名单媒体",
+      "snippet": "OpenAI拟于明年上半年完成IPO    证券时报",
+      "feed_track": "media",
+      "feed_source": "证券时报",
+      "track": "media",
+      "track_label": "白名单媒体",
+      "thread_hint": "投融资",
+      "attribute_hint": "资本事件",
+      "thread": "投融资",
+      "attribute": "资本事件",
+      "article_excerpt": "",
+      "id": "S23"
+    }
+  ]
+}
